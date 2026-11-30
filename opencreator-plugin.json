@@ -1,12 +1,10 @@
 {
   "id": "spoolman-timeout-fix",
   "name": "Spoolman Timeout Fix",
-  "version": "2.0.0",
-  "description": "Applies a 15-second minimum connect timeout to Moonraker Spoolman proxy requests at runtime.",
+  "version": "2.1.0",
+  "description": "Raises the Moonraker Spoolman proxy connect timeout to 15 seconds (runtime patch, no source files modified).",
   "author": "OpenCreator community",
-  "scripts": {
-    "install": "install.sh",
-    "update": "update.sh",
-    "uninstall": "uninstall.sh"
-  }
+  "moonraker_components": ["moonraker/spoolman_runtime_patch.py"],
+  "moonraker_config": "moonraker/spoolman-timeout-fix.conf",
+  "restart": ["moonraker"]
 }
