@@ -8,7 +8,7 @@
     {
       "name": "spoolman-timeout-fix",
       "exec": "scripts/start.sh",
-      "type": "service"
+      "type": "once"
     }
   ],
   "scripts": {
