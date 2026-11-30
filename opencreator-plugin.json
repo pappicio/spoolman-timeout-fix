@@ -1,16 +1,9 @@
 {
   "id": "spoolman-timeout-fix",
   "name": "Spoolman Timeout Fix",
-  "version": "1.0.2",
-  "description": "Enforces a minimum 15-second Moonraker Spoolman proxy connect timeout once at each printer boot.",
+  "version": "2.0.0",
+  "description": "Applies a 15-second minimum connect timeout to Moonraker Spoolman proxy requests at runtime.",
   "author": "OpenCreator community",
-  "startup": [
-    {
-      "name": "spoolman-timeout-fix",
-      "exec": "scripts/start.sh",
-      "type": "once"
-    }
-  ],
   "scripts": {
     "install": "install.sh",
     "update": "update.sh",
